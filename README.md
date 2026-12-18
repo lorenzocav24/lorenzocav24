@@ -2,7 +2,7 @@
 
 Industrial & Systems Engineering student at the University of Miami (May 2028). I build AI-powered internal tools that fix real operational problems. I start by sitting with the people who'll use them, then design, ship, and train.
 
-**Tech:** Python · TypeScript · React · FastAPI · PostgreSQL · SQL · Git · Claude Code
+**Tech:** Python · TypeScript · React · FastAPI · PostgreSQL · SQL · Git · Claude Code · Go · Rust
 
 ---
 
